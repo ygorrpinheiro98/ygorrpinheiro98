@@ -39,4 +39,4 @@ Quando não estou no terminal, estou buscando minha melhor versão no asfalto:
 **Quer trocar uma ideia sobre Linux, performance ou novos frameworks?** 
 `ls -la /contato` 
 
-[LinkedIn](SUO_LINK_AQUI) | [Email](mailto:SEU_EMAIL_AQUI)
+[LinkedIn](https://www.linkedin.com/in/ygor-rodrigues-pinheiro-472787170/?skipRedirect=true) | [Email](mailto:ygorrpinheiro@gmail.com)
