@@ -1,16 +1,32 @@
-## Hi there 👋
+A> `> root@github.com:~$ whoami`
 
-<!--
-**ygorrpinheiro98/ygorrpinheiro98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# _[ @ygorrpinheiro98 ]_
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👾 Analista @ Luizalabs (Magalu)
+
+> Focado em minimalismo, performance e automação. No código e na vida.
+
+### 👨‍💻 Tech Stack & Ambiente
+
+- **OS:** 🐧 Arch Linux (CachyOS) / Fedora
+- **Hardware:** Alta Performance
+- **Minimalismo:** Design limpo e interfaces eficientes
+- **Ferramentas:** Git, Markdown, Terminal
+
+### 🛠️ Em Desenvolvimento
+
+- [ParcelApp](#): Minimal WebApp para Finanças e Treinos de Endurance. (Linkar o repositório quando disponível)
+
+### 🏔️ Endurance & Estilo de Vida
+
+- **Jornada:** De 130kg para 95kg. A disciplina é o segredo.
+- **Esportes:** Ciclismo e Corrida.
+- **Objetivo:** 🚴‍♂️ Caminho da Fé (2026) - Planejamento em andamento.
+
+### 💡 Valores
+
+- Autonomia | Determinação | Crescimento Constante
+
+---
